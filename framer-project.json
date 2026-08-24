@@ -1,0 +1,20 @@
+{
+  "framerProjectId": "2740e3a01b83ada0",
+  "exportedComponentIds": [
+    "ZYGv3M1bZ", "tECbSCb2j", "YfaC52Hm2", "ueOmedDGT", "PAhOmDCmm",
+    "V8Jj1uKUU", "fHw6JiRiG", "QCuBlsEkj", "zk2Vf8YDT", "KWMsgQccn",
+    "Kml234o2R", "Hp6o4VGEW", "jc4j6MGY0", "xN1o1I7jR", "cB2y8H4eK",
+    "PmD_uACUW", "pww5i6_h2", "d81kB25Ye", "RvATqyF", "x7lSdjr"
+  ],
+  "exportCommands": {
+    "createExampleApp": "npx -y unframer example-app --outDir ./example-framer-app 2740e3a01b83ada0",
+    "downloadIntoExisting": "npx -y unframer --outDir src/framer 2740e3a01b83ada0"
+  },
+  "requiredEgressHosts": [
+    "unframer.co",
+    "www.unframer.co",
+    "framer.com",
+    "framerusercontent.com",
+    "app.framerstatic.com"
+  ]
+}

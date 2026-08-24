@@ -1,0 +1,49 @@
+{
+  "framerProjectId": "2740e3a01b83ada0",
+  "pages": [
+    { "nodeId": "augiA20Il", "path": "/" },
+    { "nodeId": "G8KvXQy6h", "path": "/hero-2" },
+    { "nodeId": "OMHgnNoM4", "path": "/blog" },
+    { "nodeId": "EPOTXxDLy", "path": "/contact" },
+    { "nodeId": "Q9FDpzJuX", "path": "/privacy-policy" },
+    { "nodeId": "Zxx9NKxyi", "path": "/terms-conditions" },
+    { "nodeId": "DWKlzxe96", "path": "/refund-policy" },
+    { "nodeId": "BIuHEEQ8a", "path": "/blog/:slug" },
+    { "nodeId": "o6rJDRo02", "path": "/404" },
+    { "nodeId": "O3TlqTHe8", "path": "/awards" },
+    { "nodeId": "oGMY6E_DV", "path": "/awards/:slug" }
+  ],
+  "components": [
+    { "nodeId": "ZYGv3M1bZ", "name": "Navigation" },
+    { "nodeId": "tECbSCb2j", "name": "Button" },
+    { "nodeId": "YfaC52Hm2", "name": "Section Label" },
+    { "nodeId": "ueOmedDGT", "name": "Achievement Card" },
+    { "nodeId": "PAhOmDCmm", "name": "Award Card" },
+    { "nodeId": "V8Jj1uKUU", "name": "Testimonial Card" },
+    { "nodeId": "fHw6JiRiG", "name": "FAQ Card" },
+    { "nodeId": "QCuBlsEkj", "name": "FAQs List" },
+    { "nodeId": "zk2Vf8YDT", "name": "Form Button" },
+    { "nodeId": "KWMsgQccn", "name": "Social Media Icon" },
+    { "nodeId": "Kml234o2R", "name": "Feature Card" },
+    { "nodeId": "Hp6o4VGEW", "name": "Pricing Plans" },
+    { "nodeId": "jc4j6MGY0", "name": "Blog Card" },
+    { "nodeId": "xN1o1I7jR", "name": "Footer" },
+    { "nodeId": "cB2y8H4eK", "name": "Navigation Trigger" },
+    { "nodeId": "PmD_uACUW", "name": "Navigation Link" },
+    { "nodeId": "pww5i6_h2", "name": "Navigations Links" },
+    { "nodeId": "d81kB25Ye", "name": "Promo Code" }
+  ],
+  "codeComponents": [
+    {
+      "codeFileId": "RvATqyF",
+      "path": "Workshop/ReelCarousel.tsx",
+      "insertURL": "https://framer.com/m/ReelCarousel-EXp5.js@hlaU6fdno3FTDqFDsmBx"
+    },
+    {
+      "codeFileId": "x7lSdjr",
+      "path": "Workshop/ImageComparisonSlider.tsx",
+      "insertURL": "https://framer.com/m/ImageComparisonSlider-ZHyS.js@VVNgioMpHzHnAaB2ExpB"
+    }
+  ],
+  "publishedUrls": { "production": null, "staging": null }
+}

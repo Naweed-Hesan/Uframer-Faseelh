@@ -1,0 +1,58 @@
+{
+  "_comment": "Framer CMS collections and field definitions for project 2740e3a01b83ada0. Field IDs are the auto-generated Framer keys.",
+  "collections": [
+    {
+      "id": "nDERu1lkQ",
+      "name": "Awards",
+      "managedBy": "user",
+      "routePage": "/awards/:slug",
+      "fields": [
+        { "id": "Praum3VQE", "name": "Title", "type": "string" },
+        { "id": "KbneFSJFU", "name": "Short Description", "type": "string" },
+        { "id": "kEipUkYej", "name": "Date", "type": "date" },
+        { "id": "os9c2Kdt2", "name": "Impact 1", "type": "string" },
+        { "id": "aoDshcFQL", "name": "Impact 2", "type": "string" },
+        { "id": "kgeIxNQJL", "name": "Impact 3", "type": "string" },
+        { "id": "LqHulM1Nr", "name": "Image 1", "type": "image" },
+        { "id": "F4cAblG2a", "name": "Intro Content", "type": "formattedText" },
+        { "id": "vm7HZPQ3E", "name": "Image 2", "type": "image" },
+        { "id": "mi9IVTlh2", "name": "Body Content", "type": "formattedText" },
+        { "id": "RfOffgB0S", "name": "Image 3", "type": "image" },
+        { "id": "wvyfw_lQO", "name": "Image 4", "type": "image" }
+      ]
+    },
+    {
+      "id": "bcv4hU01R",
+      "name": "FAQs",
+      "managedBy": "user",
+      "fields": [
+        { "id": "AtjWGXqCQ", "name": "Question", "type": "string", "required": true },
+        { "id": "nl54mgrDU", "name": "Answer", "type": "string", "required": true }
+      ]
+    },
+    {
+      "id": "bKwdNjqSi",
+      "name": "Blog",
+      "managedBy": "user",
+      "routePage": "/blog/:slug",
+      "fields": [
+        { "id": "FLXjmg39N", "name": "Title", "type": "string" },
+        { "id": "uHTfXP8yq", "name": "Short Summary (Article Card)", "type": "string" },
+        { "id": "I6R2CM1Ec", "name": "Summary", "type": "string" },
+        { "id": "omkZUzufP", "name": "Image", "type": "image" },
+        { "id": "psV0Vlick", "name": "Read Time", "type": "string" },
+        { "id": "zoGPPrUrL", "name": "Content", "type": "formattedText" }
+      ]
+    },
+    {
+      "id": "esG6c2hhy",
+      "name": "Legal Pages",
+      "managedBy": "user",
+      "usedBy": ["/privacy-policy", "/terms-conditions", "/refund-policy"],
+      "fields": [
+        { "id": "Kx4lMd6FJ", "name": "Title", "type": "string" },
+        { "id": "NqGm6fhS8", "name": "Content", "type": "formattedText" }
+      ]
+    }
+  ]
+}
