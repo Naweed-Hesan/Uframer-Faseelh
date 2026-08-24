@@ -7,40 +7,40 @@ source-of-truth handoff for rebuilding the website in code.
 
 | Piece | State |
 |---|---|
-| Framer design source (structure, tokens, CMS schema, code components) | ✅ in this repo, under `framer-design/` |
-| Generated React components (`.jsx` + `.css`) via unframer CLI | ⛔ blocked — see [Running the export](#running-the-export) |
+| Generated React components (`.jsx` + `.css`) | ✅ `example-framer-app/src/framer/` — all 20 |
+| Runnable Vite + Tailwind demo app | ✅ `example-framer-app/` — builds clean |
+| Framer design source (structure, tokens, CMS schema, layer tree) | ✅ `framer-design/` |
 
-The generated React export could **not** be produced from the Claude Code session that
-created this repo: the session's network egress policy blocks every Framer host the
-`unframer` CLI needs (`403` on `CONNECT`). The export is one command away on any
-machine with normal internet access — see below.
+All 20 components exported from Framer project `2740e3a01b83ada0` are present and the
+app builds (`vite build`, 61 modules, no errors).
 
-## Running the export
-
-Requires Node 18+ and a machine that can reach `unframer.co` and `framer.com`.
-Log in with the same Google account used for the Framer React Export plugin.
-
-Create a full Vite + Tailwind example app with every component:
+## Quick start
 
 ```bash
-npx -y unframer example-app --outDir ./example-framer-app 2740e3a01b83ada0
 cd example-framer-app
+npm install
 npm run dev
 ```
 
-Or download the components into an existing app:
+`src/App.tsx` renders a sample of the components with real content from the site.
+
+## Re-exporting after Framer changes
+
+The files in `src/framer/` are **generated — never hand-edit them.** After changing
+anything in Framer, re-run the export and commit the result:
 
 ```bash
-npx -y unframer --outDir src/framer 2740e3a01b83ada0
+cd example-framer-app
+npm run framer     # == unframer 2740e3a01b83ada0 --outDir src/framer
 ```
 
-Re-run either command after changing anything in Framer — the `.jsx` files are
-**generated**, never hand-edit them.
+Requires a machine that can reach `unframer.co` and `framer.com`, signed in with the
+same Google account as your Framer React Export plugin subscription.
 
 ### If the export is blocked by network policy
 
-In a Claude Code web/cloud session, add these hosts to the environment's network
-egress allowlist, then re-run the command above:
+A Claude Code web/cloud session can only run this if these hosts are on the
+environment's network egress allowlist — otherwise the CLI gets `403` on `CONNECT`:
 
 ```
 unframer.co
@@ -49,6 +49,9 @@ framer.com
 framerusercontent.com
 app.framerstatic.com
 ```
+
+Without them, export locally (or from the StackBlitz demo project) and commit the
+`src/framer/` output by hand.
 
 ## What's in `framer-design/`
 
@@ -61,6 +64,7 @@ last commit. This is what Claude (or any developer) needs to rebuild the site.
 | `design-tokens.css` | Color styles and text styles as CSS custom properties + classes |
 | `cms-schema.json` | The 4 CMS collections and every field ID / type |
 | `code-components/` | The two hand-written Framer code components, verbatim TypeScript |
+| `component-props.md` | Every component's props, types and Framer labels (generated) |
 | `pages/home.xml` | Full layer tree for `/` — Desktop, Tablet and Phone breakpoints |
 
 ### Why only the home page
