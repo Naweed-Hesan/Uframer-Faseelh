@@ -1,0 +1,1572 @@
+<Desktop
+    nodeId="WQLkyLRf1"
+    position="absolute"
+    width="1280px"
+    height="fit-content"
+    top="0px"
+    left="0px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgb(255, 255, 255)"
+    overflow="clip"
+    layout="stack"
+    stackDirection="vertical"
+    stackDistribution="start"
+    stackAlignment="center"
+>
+  <HeroSection
+      nodeId="kP2UUptki"
+      width="1fr"
+      height="fit-content"
+      maxWidth="1280px"
+      layout="stack"
+      gap="10px"
+      padding="0px 25px 0px 25px"
+      stackDirection="horizontal"
+      stackDistribution="center"
+      stackAlignment="center"
+  >
+    <HeroContent
+        nodeId="P7v1s5hJp"
+        width="1fr"
+        height="fit-content"
+        borderRadius="30px"
+        zIndex="1"
+        overflow="hidden"
+        layout="stack"
+        padding="200px 0px 260px 0px"
+        stackDirection="vertical"
+        stackDistribution="start"
+        stackAlignment="center"
+    >
+      <Image
+          nodeId="V96LoijtQ"
+          position="absolute"
+          width="120%"
+          height="905px"
+          bottom="-60px"
+          left="0px"
+          <!-- background image URL, if you pass a new image url, the image will be uploaded to Framer -->
+          backgroundImage="https://framerusercontent.com/images/haK7pc5gUzcnGMDC0GHDsLXMql0.png"
+          zIndex="0"
+       />
+      <Content
+          nodeId="HPe0OkRI8"
+          width="1fr"
+          height="fit-content"
+          maxWidth="860px"
+          <!-- background color string or project color style path (if starts with /) -->
+          backgroundColor="rgba(255, 255, 255, 0)"
+          zIndex="1"
+          overflow="visible"
+          layout="stack"
+          gap="30px"
+          stackDirection="vertical"
+          stackDistribution="center"
+          stackAlignment="center"
+      >
+        <TitleParagraph
+            nodeId="bOl66Yweu"
+            width="1fr"
+            height="fit-content"
+            overflow="visible"
+            layout="stack"
+            gap="20px"
+            stackDirection="vertical"
+            stackDistribution="center"
+            stackAlignment="center"
+        >
+          <AGreenerTomorrowStartsWithUs
+              nodeId="ZdXk01UcV"
+              width="1fr"
+              height="fit-content"
+              maxWidth="660px"
+              <!-- project text style path, always starts with / -->
+              inlineTextStyle="/Heading 1"
+          >
+            A Greener Tomorrow Starts With Us
+          </AGreenerTomorrowStartsWithUs>
+          <OurPlatformUnitesPeopleOrganizationsAndLocalGovernmentsToBri
+              nodeId="Zha32Zgv3"
+              width="1fr"
+              height="fit-content"
+              <!-- project text style path, always starts with / -->
+              inlineTextStyle="/20px Body Regular"
+          >
+            Our platform unites people, organizations, and local governments to bring nature back to cities, offset emissions, and create spaces where both communities and ecosystems thrive.
+          </OurPlatformUnitesPeopleOrganizationsAndLocalGovernmentsToBri>
+        </TitleParagraph>
+        <Button
+            nodeId="KSyRV2ka1"
+            width="fit-content"
+            height="fit-content"
+            <!-- the component id this instance uses -->
+            componentId="tECbSCb2j"
+            variant="c7MhXiMsB"
+            jOslHa4DR="Get Started"
+            nrMd07QFm="https://framer.link/nnhGcWR"
+            y3sUks4XD="true"
+         />
+      </Content>
+      <BlurGradient
+          nodeId="wTxiclT7m"
+          position="absolute"
+          width="100%"
+          height="200px"
+          bottom="0px"
+          centerX="50%"
+          <!-- background color string or project color style path (if starts with /) -->
+          backgroundColor="rgba(255, 255, 255, 0)"
+          zIndex="0"
+          overflow="clip"
+       />
+    </HeroContent>
+  </HeroSection>
+  <AboutUsSection
+      nodeId="ljiAtCdrr"
+      width="1fr"
+      height="fit-content"
+      overflow="visible"
+      layout="stack"
+      gap="10px"
+      padding="160px 0px 0px 0px"
+      stackDirection="vertical"
+      stackDistribution="center"
+      stackAlignment="center"
+  >
+    <Container
+        nodeId="cEixBxJ8S"
+        width="1fr"
+        height="fit-content"
+        maxWidth="1130px"
+        <!-- background color string or project color style path (if starts with /) -->
+        backgroundColor="rgba(255, 255, 255, 0)"
+        overflow="visible"
+        layout="stack"
+        gap="100px"
+        stackDirection="vertical"
+        stackDistribution="center"
+        stackAlignment="center"
+    >
+      <Header
+          nodeId="JDeX4iNvO"
+          width="1fr"
+          height="fit-content"
+          <!-- background color string or project color style path (if starts with /) -->
+          backgroundColor="rgba(255, 255, 255, 0)"
+          overflow="visible"
+          layout="grid"
+          gap="0px 0px"
+          gridColumns="4"
+          gridRows="1"
+          gridAlignment="center"
+          gridColumnWidthType="minmax"
+          gridColumnWidth="200"
+          gridColumnMinWidth="50"
+          gridRowHeightType="auto"
+          gridRowHeight="200"
+      >
+        <SectionLabel
+            nodeId="AoBZfiE7n"
+            width="fit-content"
+            height="fit-content"
+            <!-- background color string or project color style path (if starts with /) -->
+            backgroundColor="rgba(255, 255, 255, 0)"
+            overflow="visible"
+            layout="stack"
+            gap="10px"
+            stackDirection="horizontal"
+            stackDistribution="start"
+            stackAlignment="start"
+        >
+          <SectionLabel
+              nodeId="TJh08afwm"
+              width="fit-content"
+              height="fit-content"
+              <!-- the component id this instance uses -->
+              componentId="YfaC52Hm2"
+              QI8BDr2qw="ABOUT US"
+           />
+        </SectionLabel>
+        <Achievements
+            nodeId="dpSL28fUh"
+            width="1fr"
+            height="fit-content"
+            overflow="visible"
+            layout="stack"
+            gap="100px"
+            stackDirection="horizontal"
+            stackDistribution="start"
+            stackAlignment="start"
+            gridColumnSpan="3"
+        >
+          <AchievementCard
+              nodeId="XVYPzXTY_"
+              width="1fr"
+              height="fit-content"
+              <!-- the component id this instance uses -->
+              componentId="ueOmedDGT"
+              DSWrm9nG5="01."
+              YUFimQYCN="Millions of trees restored and protected"
+           />
+          <AchievementCard
+              nodeId="RyFjcFazg"
+              width="1fr"
+              height="fit-content"
+              <!-- the component id this instance uses -->
+              componentId="ueOmedDGT"
+              DSWrm9nG5="02."
+              YUFimQYCN="Real-time, map-based progress tracking"
+           />
+          <AchievementCard
+              nodeId="LJZpemIPL"
+              width="1fr"
+              height="fit-content"
+              <!-- the component id this instance uses -->
+              componentId="ueOmedDGT"
+              DSWrm9nG5="03."
+              YUFimQYCN="Collaborations with on-ground communities"
+           />
+        </Achievements>
+      </Header>
+      <Main
+          nodeId="xpdzLEQFC"
+          width="1fr"
+          height="fit-content"
+          <!-- background color string or project color style path (if starts with /) -->
+          backgroundColor="rgba(255, 255, 255, 0)"
+          overflow="visible"
+          layout="grid"
+          gap="0px 0px"
+          gridColumns="4"
+          gridRows="1"
+          gridAlignment="center"
+          gridColumnWidthType="minmax"
+          gridColumnWidth="200"
+          gridColumnMinWidth="50"
+          gridRowHeightType="auto"
+          gridRowHeight="200"
+      >
+        <ImageWrap
+            nodeId="q7xnMm4HM"
+            width="200px"
+            height="200px"
+            aspectRatio="1"
+            borderRadius="20px"
+            overflow="clip"
+            layout="stack"
+            gap="10px"
+            stackDirection="horizontal"
+            stackDistribution="center"
+            stackAlignment="center"
+        >
+          <Image
+              nodeId="iheN_ogqy"
+              width="100%"
+              height="200px"
+              aspectRatio="1"
+              borderRadius="0px"
+              <!-- background image URL, if you pass a new image url, the image will be uploaded to Framer -->
+              backgroundImage="https://framerusercontent.com/images/MAY2J74RjLUCTCFV0pZudHXAb2w.png"
+              overflow="clip"
+              gridFillWidth="false"
+              gridFillHeight="false"
+           />
+        </ImageWrap>
+        <TextButton
+            nodeId="yddy95hI1"
+            width="152px"
+            height="fit-content"
+            <!-- background color string or project color style path (if starts with /) -->
+            backgroundColor="rgba(255, 255, 255, 0)"
+            overflow="visible"
+            layout="stack"
+            gap="60px"
+            stackDirection="vertical"
+            stackDistribution="start"
+            stackAlignment="start"
+            gridFillHeight="false"
+            gridColumnSpan="2"
+        >
+          <ByCombiningEnvironmentalScienceWithDigitalToolsOurPlatformMa
+              nodeId="UwH_GQMva"
+              width="1fr"
+              height="fit-content"
+              <!-- project text style path, always starts with / -->
+              inlineTextStyle="/42px Body Regular"
+          >
+            By combining environmental science with digital tools our platform makes it easy to join greening initiatives, track impact in real-time, and contribute to a sustainable future.
+          </ByCombiningEnvironmentalScienceWithDigitalToolsOurPlatformMa>
+          <Button
+              nodeId="wbNseZJWb"
+              width="fit-content"
+              height="fit-content"
+              <!-- the component id this instance uses -->
+              componentId="tECbSCb2j"
+              variant="c7MhXiMsB"
+              jOslHa4DR="Get Started"
+              nrMd07QFm="https://framer.link/nnhGcWR"
+              y3sUks4XD="true"
+           />
+        </TextButton>
+        <Stack
+            nodeId="Pkzf2Svcu"
+            width="1fr"
+            height="1fr"
+            overflow="visible"
+            layout="stack"
+            gap="10px"
+            stackDirection="vertical"
+            stackDistribution="end"
+            stackAlignment="end"
+        >
+          <Stack
+              nodeId="avFrMw1Sq"
+              width="1fr"
+              height="fit-content"
+              maxWidth="221px"
+              <!-- background color string or project color style path (if starts with /) -->
+              backgroundColor="rgba(255, 255, 255, 0)"
+              overflow="clip"
+              layout="stack"
+              gap="8px"
+              stackDirection="vertical"
+              stackDistribution="center"
+              stackAlignment="start"
+          >
+            <Icon
+                nodeId="D5R06VmlD"
+                width="19px"
+                height="19px"
+                aspectRatio="1"
+                rm13cFo5g="rgb(96, 112, 89)"
+                akr7Ge2dd="2"
+                PF8qIBMI7="0.16"
+             />
+            <TechnologyMeetsNatureRestoration
+                nodeId="lF12yz63t"
+                width="1fr"
+                height="fit-content"
+                <!-- project text style path, always starts with / -->
+                inlineTextStyle="/18px Body Regular"
+            >
+              Technology Meets Nature Restoration
+            </TechnologyMeetsNatureRestoration>
+          </Stack>
+          <ImageWrap
+              nodeId="naDhuPpHe"
+              width="221px"
+              height="146px"
+              aspectRatio="1.514"
+              borderRadius="20px"
+              overflow="hidden"
+              layout="stack"
+              gap="10px"
+              stackDirection="horizontal"
+              stackDistribution="center"
+              stackAlignment="center"
+          >
+            <Image
+                nodeId="J4Dv1cVFk"
+                width="100%"
+                height="146px"
+                aspectRatio="1.511"
+                borderRadius="0px"
+                <!-- background image URL, if you pass a new image url, the image will be uploaded to Framer -->
+                backgroundImage="https://framerusercontent.com/images/MNtHc3ydeTy0M0KuASleM6xw9U.png"
+                overflow="clip"
+             />
+          </ImageWrap>
+        </Stack>
+      </Main>
+    </Container>
+  </AboutUsSection>
+  <ProgramsSection
+      nodeId="fxFDq7wAB"
+      width="1fr"
+      height="fit-content"
+      overflow="visible"
+      layout="stack"
+      gap="10px"
+      padding="160px 0px 0px 0px"
+      stackDirection="vertical"
+      stackDistribution="center"
+      stackAlignment="center"
+  >
+    <Container
+        nodeId="uu7u2uR1Q"
+        width="1fr"
+        height="fit-content"
+        maxWidth="1130px"
+        <!-- background color string or project color style path (if starts with /) -->
+        backgroundColor="rgba(255, 255, 255, 0)"
+        overflow="visible"
+        layout="stack"
+        gap="60px"
+        stackDirection="horizontal"
+        stackDistribution="start"
+        stackAlignment="start"
+    >
+      <Content
+          nodeId="u6JPz27XU"
+          width="1fr"
+          height="1fr"
+          overflow="visible"
+          layout="stack"
+          stackDirection="vertical"
+          stackDistribution="space-between"
+          stackAlignment="start"
+      >
+        <TopSection
+            nodeId="Ue_l1VnqM"
+            width="1fr"
+            height="fit-content"
+            maxWidth="560px"
+            overflow="visible"
+            layout="stack"
+            gap="10px"
+            stackDirection="vertical"
+            stackDistribution="center"
+            stackAlignment="start"
+        >
+          <SectionLabel
+              nodeId="GxuJwu27g"
+              width="fit-content"
+              height="fit-content"
+              <!-- background color string or project color style path (if starts with /) -->
+              backgroundColor="rgba(255, 255, 255, 0)"
+              overflow="clip"
+              layout="stack"
+              gap="10px"
+              stackDirection="horizontal"
+              stackDistribution="start"
+              stackAlignment="start"
+          >
+            <SectionLabel
+                nodeId="iQ17DTfcC"
+                width="fit-content"
+                height="fit-content"
+                <!-- the component id this instance uses -->
+                componentId="YfaC52Hm2"
+                QI8BDr2qw="PROGRAMS"
+             />
+          </SectionLabel>
+          <InitiativesThatShapeAGreenerFuture
+              nodeId="kT1vOh_hx"
+              width="1fr"
+              height="fit-content"
+              <!-- project text style path, always starts with / -->
+              inlineTextStyle="/Heading 2"
+          >
+            Initiatives That Shape a Greener Future
+          </InitiativesThatShapeAGreenerFuture>
+        </TopSection>
+        <BottomSection
+            nodeId="Gmcwcuur9"
+            width="1fr"
+            height="fit-content"
+            overflow="visible"
+            layout="stack"
+            gap="20px"
+            stackDirection="vertical"
+            stackDistribution="center"
+            stackAlignment="start"
+        >
+          <FromDenseForestsToUrbanRooftopsOurProgramsMakeSustainability
+              nodeId="KqoT5NUYK"
+              width="1fr"
+              height="fit-content"
+              <!-- project text style path, always starts with / -->
+              inlineTextStyle="/18px Body Regular"
+          >
+            From dense forests to urban rooftops, our programs make sustainability accessible and actionable. Explore key initiatives designed to heal environments and support community growth.
+          </FromDenseForestsToUrbanRooftopsOurProgramsMakeSustainability>
+          <Button
+              nodeId="IaZnOdELb"
+              width="fit-content"
+              height="fit-content"
+              <!-- the component id this instance uses -->
+              componentId="tECbSCb2j"
+              variant="c7MhXiMsB"
+              jOslHa4DR="Get Started"
+              nrMd07QFm="https://framer.link/nnhGcWR"
+              y3sUks4XD="true"
+           />
+        </BottomSection>
+      </Content>
+      <Slides
+          nodeId="F0zAFLc_g"
+          width="1fr"
+          height="fit-content"
+          overflow="hidden"
+          layout="stack"
+          gap="10px"
+          stackDirection="horizontal"
+          stackDistribution="start"
+          stackAlignment="start"
+      >
+        <ReelCarousel
+            nodeId="uMyYVmL4J"
+            width="1fr"
+            height="729px"
+            aspectRatio="0.734"
+            <!-- the component id this instance uses -->
+            componentId="RvATqyF"
+            autoPlaySpeed="4000"
+            pauseOnHover="false"
+            theme="dark"
+            <!-- background color string or project color style path (if starts with /) -->
+            backgroundColor="rgb(255, 255, 255)"
+            textColor="rgb(0, 0, 0)"
+            dateColor="rgb(204, 204, 204)"
+            overlayColor="rgba(0, 0, 0, 0.4)"
+            progressColor="rgb(0, 0, 0)"
+            showDate="true"
+            showTitle="true"
+            showDescription="true"
+            showControls="true"
+            animationPreset="smooth"
+            animationTiming="200"
+            borderRadius="30"
+            padding="24"
+            contentAlignment="bottom"
+            elementOrder="date,title,description"
+            contentSpacing="16"
+            elementSpacing="8"
+            showArrows="true"
+            arrowType="chevron"
+            arrowPosition="sides"
+            arrowSize="36"
+            arrowColor="rgb(255, 255, 255)"
+            arrowOpacity="1"
+            progressBarHeight="4"
+            progressBarRadius="2"
+         />
+      </Slides>
+    </Container>
+  </ProgramsSection>
+  <WhyUsSection
+      nodeId="VTvnuIdHS"
+      width="1fr"
+      height="fit-content"
+      overflow="visible"
+      layout="stack"
+      gap="10px"
+      padding="160px 0px 0px 0px"
+      stackDirection="vertical"
+      stackDistribution="center"
+      stackAlignment="center"
+  >
+    <Container
+        nodeId="cOSswhNwT"
+        width="1fr"
+        height="fit-content"
+        maxWidth="1130px"
+        <!-- background color string or project color style path (if starts with /) -->
+        backgroundColor="rgba(255, 255, 255, 0)"
+        overflow="visible"
+        layout="stack"
+        gap="60px"
+        stackDirection="vertical"
+        stackDistribution="start"
+        stackAlignment="center"
+    >
+      <Header
+          nodeId="BUakI_9hn"
+          width="1fr"
+          height="fit-content"
+          overflow="visible"
+          layout="stack"
+          gap="20px"
+          stackDirection="horizontal"
+          stackDistribution="start"
+          stackAlignment="center"
+      >
+        <LabelTitle
+            nodeId="wSawuO9Aq"
+            width="1fr"
+            height="fit-content"
+            maxWidth="560px"
+            overflow="visible"
+            layout="stack"
+            gap="10px"
+            stackDirection="vertical"
+            stackDistribution="center"
+            stackAlignment="start"
+        >
+          <SectionLabel
+              nodeId="MNrD52CaX"
+              width="fit-content"
+              height="fit-content"
+              <!-- background color string or project color style path (if starts with /) -->
+              backgroundColor="rgba(255, 255, 255, 0)"
+              overflow="clip"
+              layout="stack"
+              gap="10px"
+              stackDirection="horizontal"
+              stackDistribution="start"
+              stackAlignment="start"
+          >
+            <SectionLabel
+                nodeId="JwvxQxSZp"
+                width="fit-content"
+                height="fit-content"
+                <!-- the component id this instance uses -->
+                componentId="YfaC52Hm2"
+                QI8BDr2qw="WHY CHOOSE US"
+             />
+          </SectionLabel>
+          <APlatformBuiltOnTrustAndTransparency
+              nodeId="aO13kAoUx"
+              width="1fr"
+              height="fit-content"
+              <!-- project text style path, always starts with / -->
+              inlineTextStyle="/Heading 2"
+          >
+            A Platform Built on Trust and Transparency
+          </APlatformBuiltOnTrustAndTransparency>
+        </LabelTitle>
+      </Header>
+      <Cards
+          nodeId="BGCKxB3_K"
+          width="1fr"
+          height="fit-content"
+          overflow="visible"
+          layout="grid"
+          gap="20px 20px"
+          gridColumns="3"
+          gridRows="2"
+          gridAlignment="center"
+          gridColumnWidthType="minmax"
+          gridColumnWidth="200"
+          gridColumnMinWidth="50"
+          gridRowHeightType="fixed"
+          gridRowHeight="320"
+      >
+        <FeatureCard
+            nodeId="DKiuYt_Vm"
+            width="1fr"
+            height="100%"
+            <!-- the component id this instance uses -->
+            componentId="Kml234o2R"
+            JsrwQtwXx="Verified Impact & Measurable Results"
+            gaxERypSj="Access detailed reports that highlight tangible environmental achievements."
+         />
+        <FeatureCard
+            nodeId="fExDre9mO"
+            width="1fr"
+            height="100%"
+            <!-- the component id this instance uses -->
+            componentId="Kml234o2R"
+            JsrwQtwXx="Collaboration Tools for Every Organization"
+            gaxERypSj="Plan, track, and share your progress with ease using integrated dashboards."
+         />
+        <Card
+            nodeId="sEpM9wTln"
+            width="1fr"
+            height="100%"
+            borderRadius="40px"
+            borderWidth="1px"
+            borderStyle="solid"
+            borderColor="/Black 10%"
+            overflow="clip"
+            layout="stack"
+            gap="40px"
+            stackDirection="vertical"
+            stackDistribution="center"
+            stackAlignment="start"
+            gridFillHeight="false"
+            gridAlignX="start"
+            gridAlignY="start"
+            gridColumnSpan="1"
+            gridRowSpan="2"
+        >
+          <ImageComparisonSlider
+              nodeId="saSQ6KEp2"
+              width="100%"
+              height="100%"
+              <!-- the component id this instance uses -->
+              componentId="x7lSdjr"
+              orientation="horizontal"
+              initialPosition="50"
+              dividerColor="rgba(255, 255, 255, 0.1)"
+              dividerWidth="2"
+              dividerShadow="true"
+              showHandle="true"
+              handleColor="rgb(255, 255, 255)"
+              handleSize="40"
+              followCursor="false"
+              cursorStyle="resize"
+           />
+        </Card>
+        <Card
+            nodeId="vKtKPZmfh"
+            width="1fr"
+            height="100%"
+            borderRadius="40px"
+            borderWidth="1px"
+            borderStyle="solid"
+            borderColor="/Black 10%"
+            overflow="clip"
+            layout="stack"
+            gap="40px"
+            padding="32px"
+            stackDirection="vertical"
+            stackDistribution="end"
+            stackAlignment="start"
+            gridFillHeight="false"
+            gridAlignX="start"
+            gridAlignY="start"
+            gridColumnSpan="2"
+        >
+          <Image
+              nodeId="cqTbZfJVT"
+              position="absolute"
+              width="100%"
+              height="100%"
+              top="0px"
+              left="0px"
+              borderRadius="40px"
+              <!-- background image URL, if you pass a new image url, the image will be uploaded to Framer -->
+              backgroundImage="https://framerusercontent.com/images/3pDV8uE04GwNPUCdixayuq4UVXk.png"
+              borderWidth="1px"
+              borderStyle="solid"
+              borderColor="/Black 10%"
+              overflow="clip"
+              gap="40px"
+              padding="32px"
+              gridFillHeight="false"
+              gridAlignX="start"
+              gridAlignY="start"
+              gridColumnSpan="2"
+           />
+          <Text
+              nodeId="ib0jdm4as"
+              width="1fr"
+              height="fit-content"
+              maxWidth="460px"
+              overflow="clip"
+              layout="stack"
+              gap="10px"
+              stackDirection="vertical"
+              stackDistribution="end"
+              stackAlignment="center"
+          >
+            <DataBackedEnvironmentalInsights
+                nodeId="WSruSmQgD"
+                width="1fr"
+                height="fit-content"
+                <!-- project text style path, always starts with / -->
+                inlineTextStyle="/Heading 3"
+            >
+              Data-Backed Environmental Insights
+            </DataBackedEnvironmentalInsights>
+            <MakeInformedDecisionsWithAnalyticsDesignedToMeasureRealImpac
+                nodeId="FASLmvOyj"
+                width="1fr"
+                height="fit-content"
+                <!-- project text style path, always starts with / -->
+                inlineTextStyle="/16px Body Regular"
+            >
+              Make informed decisions with analytics designed to measure real impact.
+            </MakeInformedDecisionsWithAnalyticsDesignedToMeasureRealImpac>
+          </Text>
+        </Card>
+      </Cards>
+    </Container>
+  </WhyUsSection>
+  <AwardsSection
+      nodeId="maM23dqZ8"
+      width="1fr"
+      height="fit-content"
+      overflow="visible"
+      layout="stack"
+      gap="10px"
+      padding="160px 0px 0px 0px"
+      stackDirection="vertical"
+      stackDistribution="center"
+      stackAlignment="center"
+  >
+    <Container
+        nodeId="CWTWidsNT"
+        width="1fr"
+        height="fit-content"
+        maxWidth="1130px"
+        <!-- background color string or project color style path (if starts with /) -->
+        backgroundColor="rgba(255, 255, 255, 0)"
+        overflow="visible"
+        layout="stack"
+        gap="60px"
+        stackDirection="vertical"
+        stackDistribution="start"
+        stackAlignment="start"
+    >
+      <Header
+          nodeId="J1IODLoBR"
+          width="1fr"
+          height="fit-content"
+          overflow="visible"
+          layout="stack"
+          gap="20px"
+          stackDirection="horizontal"
+          stackDistribution="space-between"
+          stackAlignment="end"
+      >
+        <LabelTitle
+            nodeId="x2NQW_ye7"
+            width="1fr"
+            height="fit-content"
+            maxWidth="560px"
+            overflow="visible"
+            layout="stack"
+            gap="10px"
+            stackDirection="vertical"
+            stackDistribution="center"
+            stackAlignment="start"
+        >
+          <SectionLabel
+              nodeId="qa0eW09hE"
+              width="fit-content"
+              height="fit-content"
+              <!-- background color string or project color style path (if starts with /) -->
+              backgroundColor="rgba(255, 255, 255, 0)"
+              overflow="clip"
+              layout="stack"
+              gap="10px"
+              stackDirection="horizontal"
+              stackDistribution="start"
+              stackAlignment="start"
+          >
+            <SectionLabel
+                nodeId="rFFwoQPQN"
+                width="fit-content"
+                height="fit-content"
+                <!-- the component id this instance uses -->
+                componentId="YfaC52Hm2"
+                QI8BDr2qw="Awards"
+             />
+          </SectionLabel>
+          <CelebratingOurCollectiveAchievements
+              nodeId="ib5Zqoay4"
+              width="1fr"
+              height="fit-content"
+              <!-- project text style path, always starts with / -->
+              inlineTextStyle="/Heading 2"
+          >
+            Celebrating Our Collective Achievements
+          </CelebratingOurCollectiveAchievements>
+        </LabelTitle>
+        <Button
+            nodeId="fiMb3Vmlq"
+            width="fit-content"
+            height="fit-content"
+            <!-- the component id this instance uses -->
+            componentId="tECbSCb2j"
+            variant="c7MhXiMsB"
+            jOslHa4DR="See All Awards"
+            nrMd07QFm="/awards"
+            y3sUks4XD="false"
+         />
+      </Header>
+      <AwardsCards
+          nodeId="kRDqqWKni"
+          width="1fr"
+          height="fit-content"
+          borderWidth="1px 0px 0px 0px"
+          borderStyle="solid"
+          borderColor="/Black 10%"
+          layout="stack"
+          stackDirection="vertical"
+          stackDistribution="center"
+          stackAlignment="start"
+      >
+        <AwardCard
+            nodeId="g82ucRkqJ"
+            width="1fr"
+            height="fit-content"
+            <!-- the component id this instance uses -->
+            componentId="PAhOmDCmm"
+            variant="MuuOjOJha"
+            tnXNhoP5w="2025"
+            xGrA5AJzR="Earth Impact Award"
+            XQ6mGMw1k="Recognized for pioneering innovations in ecosystem restoration."
+            SWE_Ju903="/awards/:slug"
+            s0J7M3h78="false"
+         />
+      </AwardsCards>
+    </Container>
+  </AwardsSection>
+  <PricingSection
+      nodeId="fQr9Xngqy"
+      width="1fr"
+      height="fit-content"
+      overflow="visible"
+      layout="stack"
+      gap="10px"
+      padding="160px 0px 0px 0px"
+      stackDirection="vertical"
+      stackDistribution="center"
+      stackAlignment="center"
+  >
+    <Container
+        nodeId="deCN0YB8o"
+        width="1fr"
+        height="fit-content"
+        maxWidth="1130px"
+        <!-- background color string or project color style path (if starts with /) -->
+        backgroundColor="rgba(255, 255, 255, 0)"
+        overflow="visible"
+        layout="stack"
+        gap="60px"
+        stackDirection="vertical"
+        stackDistribution="start"
+        stackAlignment="center"
+    >
+      <Header
+          nodeId="LQGk1qnXf"
+          width="1fr"
+          height="fit-content"
+          overflow="visible"
+          layout="stack"
+          gap="20px"
+          stackDirection="horizontal"
+          stackDistribution="start"
+          stackAlignment="center"
+      >
+        <LabelTitle
+            nodeId="tlmO1G5fq"
+            width="1fr"
+            height="fit-content"
+            maxWidth="560px"
+            overflow="visible"
+            layout="stack"
+            gap="10px"
+            stackDirection="vertical"
+            stackDistribution="center"
+            stackAlignment="start"
+        >
+          <SectionLabel
+              nodeId="LBQek52Ug"
+              width="fit-content"
+              height="fit-content"
+              <!-- background color string or project color style path (if starts with /) -->
+              backgroundColor="rgba(255, 255, 255, 0)"
+              overflow="clip"
+              layout="stack"
+              gap="10px"
+              stackDirection="horizontal"
+              stackDistribution="start"
+              stackAlignment="start"
+          >
+            <SectionLabel
+                nodeId="ID4qidjS3"
+                width="fit-content"
+                height="fit-content"
+                <!-- the component id this instance uses -->
+                componentId="YfaC52Hm2"
+                QI8BDr2qw="PRICING"
+             />
+          </SectionLabel>
+          <SimplePlansForEveryMission
+              nodeId="CnvpSH3QI"
+              width="1fr"
+              height="fit-content"
+              <!-- project text style path, always starts with / -->
+              inlineTextStyle="/Heading 2"
+          >
+            Simple Plans for Every Mission
+          </SimplePlansForEveryMission>
+        </LabelTitle>
+      </Header>
+      <PricingPlans
+          nodeId="YdpM9tjsu"
+          width="1fr"
+          height="fit-content"
+          <!-- the component id this instance uses -->
+          componentId="Hp6o4VGEW"
+          variant="r2h3X5NTX"
+          kPNMSDwYW="row"
+       />
+    </Container>
+  </PricingSection>
+  <TestimonialsSection
+      nodeId="ZZtYo_lef"
+      width="1fr"
+      height="fit-content"
+      overflow="visible"
+      layout="stack"
+      gap="10px"
+      padding="160px 0px 0px 0px"
+      stackDirection="vertical"
+      stackDistribution="center"
+      stackAlignment="center"
+  >
+    <Container
+        nodeId="rplcySUMa"
+        width="1fr"
+        height="fit-content"
+        maxWidth="1130px"
+        <!-- background color string or project color style path (if starts with /) -->
+        backgroundColor="rgba(255, 255, 255, 0)"
+        overflow="visible"
+        layout="stack"
+        gap="60px"
+        stackDirection="vertical"
+        stackDistribution="start"
+        stackAlignment="center"
+    >
+      <Header
+          nodeId="vLYBep7T3"
+          width="1fr"
+          height="fit-content"
+          overflow="visible"
+          layout="stack"
+          gap="20px"
+          stackDirection="horizontal"
+          stackDistribution="start"
+          stackAlignment="center"
+      >
+        <LabelTitle
+            nodeId="p_kwGsAoV"
+            width="1fr"
+            height="fit-content"
+            maxWidth="560px"
+            overflow="visible"
+            layout="stack"
+            gap="10px"
+            stackDirection="vertical"
+            stackDistribution="center"
+            stackAlignment="start"
+        >
+          <SectionLabel
+              nodeId="mrLg3l6At"
+              width="fit-content"
+              height="fit-content"
+              <!-- background color string or project color style path (if starts with /) -->
+              backgroundColor="rgba(255, 255, 255, 0)"
+              overflow="clip"
+              layout="stack"
+              gap="10px"
+              stackDirection="horizontal"
+              stackDistribution="start"
+              stackAlignment="start"
+          >
+            <SectionLabel
+                nodeId="YoVLb3bYJ"
+                width="fit-content"
+                height="fit-content"
+                <!-- the component id this instance uses -->
+                componentId="YfaC52Hm2"
+                QI8BDr2qw="TESTIMONIAL"
+             />
+          </SectionLabel>
+          <StoriesFromOurGlobalCommunity
+              nodeId="KdTieSnaQ"
+              width="1fr"
+              height="fit-content"
+              <!-- project text style path, always starts with / -->
+              inlineTextStyle="/Heading 2"
+          >
+            Stories from Our Global Community
+          </StoriesFromOurGlobalCommunity>
+        </LabelTitle>
+      </Header>
+      <Main
+          nodeId="lovlyDyw_"
+          width="1fr"
+          height="fit-content"
+          overflow="visible"
+          layout="stack"
+          gap="20px"
+          stackDirection="horizontal"
+          stackDistribution="center"
+          stackAlignment="start"
+      >
+        <ImageWrap
+            nodeId="i9gQM7s5E"
+            width="1fr"
+            height="480px"
+            aspectRatio="1.156"
+            borderRadius="40px"
+            overflow="clip"
+            layout="stack"
+            gap="100px"
+            stackDirection="horizontal"
+            stackDistribution="center"
+            stackAlignment="center"
+            gridFillHeight="false"
+            gridAlignX="end"
+            gridAlignY="center"
+        >
+          <Image
+              nodeId="xLUz8dEl9"
+              width="100%"
+              height="100%"
+              borderRadius="40px"
+              <!-- background image URL, if you pass a new image url, the image will be uploaded to Framer -->
+              backgroundImage="https://framerusercontent.com/images/U6JSAEPnSbtTcEAcfU9dIK1lg.png"
+              overflow="clip"
+              gap="100px"
+              padding="40px"
+              gridFillHeight="false"
+              gridAlignX="end"
+              gridAlignY="center"
+           />
+        </ImageWrap>
+        <CarouselWrapper
+            nodeId="iqHPdFcKH"
+            width="1fr"
+            height="480px"
+            aspectRatio="1.156"
+            borderRadius="40px"
+            borderWidth="1px"
+            borderStyle="solid"
+            borderColor="/Black 10%"
+            overflow="visible"
+            layout="stack"
+            gap="10px"
+            stackDirection="horizontal"
+            stackDistribution="center"
+            stackAlignment="center"
+        >
+          <Slideshow
+              nodeId="uJcMtvAGw"
+              width="1fr"
+              height="1fr"
+              direction="top"
+              autoPlayControl="false"
+              intervalControl="1.5"
+              dragControl="false"
+              startFrom="0"
+              alignment="center"
+              itemAmount="1"
+              gap="10"
+              borderRadius="0"
+           />
+        </CarouselWrapper>
+      </Main>
+    </Container>
+  </TestimonialsSection>
+  <FaqsSection
+      nodeId="P0x8iT9N3"
+      width="1fr"
+      height="fit-content"
+      overflow="visible"
+      layout="stack"
+      gap="10px"
+      padding="160px 0px 0px 0px"
+      stackDirection="vertical"
+      stackDistribution="center"
+      stackAlignment="center"
+  >
+    <Container
+        nodeId="vyFY13sw9"
+        width="1fr"
+        height="fit-content"
+        maxWidth="1130px"
+        <!-- background color string or project color style path (if starts with /) -->
+        backgroundColor="rgba(255, 255, 255, 0)"
+        overflow="visible"
+        layout="stack"
+        gap="60px"
+        stackDirection="vertical"
+        stackDistribution="start"
+        stackAlignment="center"
+    >
+      <Header
+          nodeId="xxBWkyNXd"
+          width="1fr"
+          height="fit-content"
+          overflow="visible"
+          layout="stack"
+          gap="20px"
+          stackDirection="horizontal"
+          stackDistribution="start"
+          stackAlignment="center"
+      >
+        <LabelTitle
+            nodeId="mZBfmpM1E"
+            width="1fr"
+            height="fit-content"
+            maxWidth="560px"
+            overflow="visible"
+            layout="stack"
+            gap="10px"
+            stackDirection="vertical"
+            stackDistribution="center"
+            stackAlignment="start"
+        >
+          <SectionLabel
+              nodeId="iJ6m4Pcrs"
+              width="fit-content"
+              height="fit-content"
+              <!-- background color string or project color style path (if starts with /) -->
+              backgroundColor="rgba(255, 255, 255, 0)"
+              overflow="clip"
+              layout="stack"
+              gap="10px"
+              stackDirection="horizontal"
+              stackDistribution="start"
+              stackAlignment="start"
+          >
+            <SectionLabel
+                nodeId="o7hqq3wy1"
+                width="fit-content"
+                height="fit-content"
+                <!-- the component id this instance uses -->
+                componentId="YfaC52Hm2"
+                QI8BDr2qw="FAQs"
+             />
+          </SectionLabel>
+          <YourQuestionsAnswered
+              nodeId="lWGaNs7Ga"
+              width="1fr"
+              height="fit-content"
+              <!-- project text style path, always starts with / -->
+              inlineTextStyle="/Heading 2"
+          >
+            Your Questions, Answered
+          </YourQuestionsAnswered>
+        </LabelTitle>
+      </Header>
+      <FaQsList
+          nodeId="cC_wBoHVy"
+          width="1fr"
+          height="fit-content"
+          <!-- the component id this instance uses -->
+          componentId="QCuBlsEkj"
+       />
+    </Container>
+  </FaqsSection>
+  <BlogSection
+      nodeId="Ai9y91EC6"
+      width="1fr"
+      height="fit-content"
+      overflow="visible"
+      layout="stack"
+      gap="10px"
+      padding="160px 0px 160px 0px"
+      stackDirection="vertical"
+      stackDistribution="center"
+      stackAlignment="center"
+  >
+    <Container
+        nodeId="psnUQFWNI"
+        width="1fr"
+        height="fit-content"
+        maxWidth="1130px"
+        <!-- background color string or project color style path (if starts with /) -->
+        backgroundColor="rgba(255, 255, 255, 0)"
+        overflow="visible"
+        layout="stack"
+        gap="60px"
+        stackDirection="vertical"
+        stackDistribution="start"
+        stackAlignment="center"
+    >
+      <Header
+          nodeId="K1KfaSZBt"
+          width="1fr"
+          height="fit-content"
+          overflow="visible"
+          layout="stack"
+          gap="20px"
+          stackDirection="horizontal"
+          stackDistribution="space-between"
+          stackAlignment="end"
+      >
+        <LabelTitle
+            nodeId="wXIx85Hhc"
+            width="1fr"
+            height="fit-content"
+            maxWidth="560px"
+            overflow="visible"
+            layout="stack"
+            gap="10px"
+            stackDirection="vertical"
+            stackDistribution="center"
+            stackAlignment="start"
+        >
+          <SectionLabel
+              nodeId="k4_ZTAH5r"
+              width="fit-content"
+              height="fit-content"
+              <!-- background color string or project color style path (if starts with /) -->
+              backgroundColor="rgba(255, 255, 255, 0)"
+              overflow="clip"
+              layout="stack"
+              gap="10px"
+              stackDirection="horizontal"
+              stackDistribution="start"
+              stackAlignment="start"
+          >
+            <SectionLabel
+                nodeId="jFg0SEhAG"
+                width="fit-content"
+                height="fit-content"
+                <!-- the component id this instance uses -->
+                componentId="YfaC52Hm2"
+                QI8BDr2qw="BLOG"
+             />
+          </SectionLabel>
+          <LatestFromTheFaseelhJournal
+              nodeId="mrVyPGqUz"
+              width="1fr"
+              height="fit-content"
+              <!-- project text style path, always starts with / -->
+              inlineTextStyle="/Heading 2"
+          >
+            Latest from the Faseelh Journal
+          </LatestFromTheFaseelhJournal>
+        </LabelTitle>
+        <Button
+            nodeId="Hc5WgrIzp"
+            width="fit-content"
+            height="fit-content"
+            <!-- the component id this instance uses -->
+            componentId="tECbSCb2j"
+            variant="c7MhXiMsB"
+            jOslHa4DR="See All Articles"
+            nrMd07QFm="/blog"
+            y3sUks4XD="false"
+         />
+      </Header>
+      <BlogCards
+          nodeId="Fn6xYLccD"
+          width="1fr"
+          height="fit-content"
+          <!-- background color string or project color style path (if starts with /) -->
+          backgroundColor="rgba(255, 255, 255, 0)"
+          overflow="visible"
+          layout="stack"
+          gap="10px"
+          stackDirection="horizontal"
+          stackDistribution="center"
+          stackAlignment="center"
+      >
+        <Blog
+            nodeId="A9oHGQzqz"
+            width="1fr"
+            height="fit-content"
+            layout="grid"
+            gap="20px 20px"
+            gridColumns="3"
+            gridRows="2"
+            gridAlignment="center"
+            gridColumnWidthType="minmax"
+            gridColumnWidth="200"
+            gridColumnMinWidth="50"
+            gridRowHeightType="fit"
+            gridRowHeight="200"
+        >
+          <BlogCard
+              nodeId="BxKGQlQT5"
+              width="344px"
+              height="100%"
+              <!-- the component id this instance uses -->
+              componentId="jc4j6MGY0"
+              eq1bfUtHV="Collaboration for Climate Action"
+              hDvLDnBDz="Why teamwork is the foundation of lasting environmental change."
+              u3qjlDHSa="/blog/:slug"
+           />
+        </Blog>
+      </BlogCards>
+    </Container>
+  </BlogSection>
+</Desktop>
+<!-- This is a non-primary variant. To see children inside, call getNodeXml again on this nodeId. -->
+<Tablet
+    nodeId="lpOy75a0Q"
+    position="absolute"
+    width="810px"
+    height="fit-content"
+    top="0px"
+    left="1380px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgb(255, 255, 255)"
+    overflow="clip"
+    layout="stack"
+    stackDirection="vertical"
+    stackDistribution="start"
+    stackAlignment="center"
+ />
+<!-- This is a non-primary variant. To see children inside, call getNodeXml again on this nodeId. -->
+<Phone
+    nodeId="e7lRCpOiB"
+    position="absolute"
+    width="390px"
+    height="fit-content"
+    top="0px"
+    left="2290px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgb(255, 255, 255)"
+    overflow="clip"
+    layout="stack"
+    stackDirection="vertical"
+    stackDistribution="start"
+    stackAlignment="center"
+ />
+<TestimonialCard1
+    nodeId="XQR4oDZoA"
+    position="absolute"
+    width="550px"
+    height="560px"
+    top="4841px"
+    left="-1462px"
+    <!-- the component id this instance uses -->
+    componentId="V8Jj1uKUU"
+    ufaaDqzVy="Before using Faseelh, we struggled to visualize the real results of our projects. Now, every seed we plant, every tree we restore, and every ton of carbon saved is tracked and displayed beautifully. It’s more than software, it’s a movement powered by clarity and purpose."
+    wqbDxQt26="Elena K."
+    FOhrmsVKu="Project Coordinator"
+ />
+<TestimonialCard2
+    nodeId="QxFoG74gE"
+    position="absolute"
+    width="550px"
+    height="560px"
+    top="4841px"
+    left="-871px"
+    <!-- the component id this instance uses -->
+    componentId="V8Jj1uKUU"
+    ufaaDqzVy="Faseelh turned our sustainability reports from vague summaries into precise, data-backed stories. Our donors and partners can finally see the measurable difference their support creates, and that has completely changed how we communicate our impact."
+    wqbDxQt26="Liam J."
+    FOhrmsVKu="Corporate Partner"
+ />
+<TestimonialCard3
+    nodeId="BhGqp2pZc"
+    position="absolute"
+    width="550px"
+    height="560px"
+    top="5430px"
+    left="-1462px"
+    <!-- the component id this instance uses -->
+    componentId="V8Jj1uKUU"
+    ufaaDqzVy="The platform simplified everything — from monitoring local planting sites to sharing progress with our international partners. It gave our small organization a professional edge and built trust with every new collaboration."
+    wqbDxQt26="Sara P."
+    FOhrmsVKu="Environmental NGO Founder"
+ />
+<TestimonialCard4
+    nodeId="X61SeY36P"
+    position="absolute"
+    width="550px"
+    height="560px"
+    top="5430px"
+    left="-871px"
+    <!-- the component id this instance uses -->
+    componentId="V8Jj1uKUU"
+    ufaaDqzVy="What stands out about Faseelh is how human it feels. Despite the advanced analytics and dashboards, the platform reminds us that behind every dataset are communities, forests, and real people working toward a healthier planet."
+    wqbDxQt26="David M."
+    FOhrmsVKu="Sustainability Consultant"
+ />
+<TestimonialCard5
+    nodeId="PssUUf10B"
+    position="absolute"
+    width="550px"
+    height="560px"
+    top="6019px"
+    left="-1124px"
+    <!-- the component id this instance uses -->
+    componentId="V8Jj1uKUU"
+    ufaaDqzVy="With Faseelh, we no longer guess whether our initiatives make a difference — we can prove it. The transparency and accountability it brings to our environmental projects have strengthened our credibility with both investors and the public."
+    wqbDxQt26="Nora L."
+    FOhrmsVKu="Corporate Sustainability Director"
+ />
+<PromoCode
+    nodeId="ScXI8iJuj"
+    position="absolute"
+    width="1280px"
+    height="fit-content"
+    top="-471px"
+    left="0px"
+    <!-- the component id this instance uses -->
+    componentId="d81kB25Ye"
+ />
+<Note
+    nodeId="K57JDkPVJ"
+    position="absolute"
+    width="427px"
+    height="329px"
+    top="121px"
+    left="-527px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="/Black"
+    borderRadius="20px"
+    overflow="hidden"
+    layout="stack"
+    gap="10px"
+    padding="20px"
+    stackDirection="vertical"
+    stackDistribution="start"
+    stackAlignment="center"
+>
+  <!-- Call getNodeXml on this node to get more details, character limit was reached -->
+</Note>
+<StickyNote
+    nodeId="LGM0q6O18"
+    position="absolute"
+    width="424px"
+    height="305px"
+    top="4017px"
+    left="-465px"
+    note="Use the CMS to update this section's content
+
+-Awards CMS Collection"
+    color="yellow"
+    alignment="left"
+    useScriptFont="false"
+    smallFont="false"
+    preview="false"
+    shadow="true"
+ />
+<StickyNote
+    nodeId="JSnUmJDSb"
+    position="absolute"
+    width="424px"
+    height="305px"
+    top="6654px"
+    left="-498px"
+    note="Use the CMS to update this section's content
+
+-FAQs CMS Collection"
+    color="yellow"
+    alignment="left"
+    useScriptFont="false"
+    smallFont="false"
+    preview="false"
+    shadow="true"
+ />
+<StickyNote
+    nodeId="yUTWSHMcV"
+    position="absolute"
+    width="424px"
+    height="305px"
+    top="7388px"
+    left="-498px"
+    note="Use the CMS to update this section's content
+
+-Blog CMS Collection"
+    color="yellow"
+    alignment="left"
+    useScriptFont="false"
+    smallFont="false"
+    preview="false"
+    shadow="true"
+ />
+<Domains
+    nodeId="dUkREiJBz"
+    position="absolute"
+    width="fit-content"
+    height="fit-content"
+    top="121px"
+    left="-1314px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="/Cream"
+    overflow="hidden"
+    layout="stack"
+    gap="60px"
+    padding="60px"
+    stackDirection="vertical"
+    stackDistribution="center"
+    stackAlignment="start"
+>
+  <!-- Call getNodeXml on this node to get more details, character limit was reached -->
+</Domains>

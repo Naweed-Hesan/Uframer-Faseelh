@@ -61,8 +61,24 @@ last commit. This is what Claude (or any developer) needs to rebuild the site.
 | `design-tokens.css` | Color styles and text styles as CSS custom properties + classes |
 | `cms-schema.json` | The 4 CMS collections and every field ID / type |
 | `code-components/` | The two hand-written Framer code components, verbatim TypeScript |
-| `pages/` | Layer-tree XML per page |
-| `components/` | Layer-tree XML per component |
+| `pages/home.xml` | Full layer tree for `/` — Desktop, Tablet and Phone breakpoints |
+
+### Why only the home page
+
+The Framer plugin API only exposes the page **currently open in the Framer app**, so a
+session can read exactly one page's layer tree. `/` was the open page when this was
+captured; every other page returns `Node is not a text node`.
+
+To capture another page, open it in Framer and ask Claude to read that page's node ID
+from `project-structure.json`. This is a workaround, not the real path — the unframer
+export above covers all pages and components at once and produces actual React code.
+
+`pages/home.xml` is still the most useful single artifact here: it names every section,
+carries the real copy, spacing, colors and image URLs, and lists which component each
+instance uses (`componentId`, cross-referenced in `project-structure.json`).
+
+**Home page sections, in order:** Hero, About Us, Programs, Why Us, Awards, Pricing,
+Testimonials, FAQs, Blog.
 
 ## Project overview
 
